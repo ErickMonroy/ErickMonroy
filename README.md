@@ -2,13 +2,13 @@
  Hola soy Erick Monroy
 </h1>
 <p align="center">
-Estudiante de Lic. Ciencias de la Informática | UPIICSA - IPN
+Lic. Ciencias de la Informática | UPIICSA - IPN
 <br>
 
 
 <div align="justify">
 
-Soy estudiante de octavo semestre de la Lic. en Ciencias de la Informática, cuento con especialización en **Big Data y bases de datos NoSQL**, mi  mayor enfoque es construir proyectos funcionales y bien estructurados que resuelvan problemas reales, aplicando buenas prácticas de desarrollo y control de versiones. Actualmente busco integrarme a equipos de trabajo donde pueda aplicar mis conocimientos y seguir aprendiendo.
+Soy Lic. en Ciencias de la Informática, cuento con especialización en **Big Data y bases de datos NoSQL**, mi  mayor enfoque es construir proyectos funcionales y bien estructurados que resuelvan problemas reales, aplicando buenas prácticas de desarrollo y control de versiones. Actualmente busco integrarme a equipos de trabajo donde pueda aplicar mis conocimientos y seguir aprendiendo.
  
 
 ## 🧩 Habilidades blandas
