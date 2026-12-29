@@ -2,7 +2,7 @@
 
 <h3 align="center">
   Lic. Ciencias de la Informática
-  <img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=ffffff&center=false&vCenter=true&width=180&height=30&lines=%7C+UPIICSA+-+IPN;%7C+Big+Data;%7C+Bases+de+Datos;%7C+QA+Tester" alt="UPIICSA IPN" />
+  <img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=blue&center=false&vCenter=true&width=180&height=30&lines=%7C+UPIICSA+-+IPN;%7C+Big+Data;%7C+Bases+de+Datos;%7C+QA+Tester" alt="UPIICSA IPN" />
 </h3>
 
 <div align="justify">
