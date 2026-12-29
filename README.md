@@ -7,11 +7,13 @@
 
 <div align="justify">
 Soy licenciado en Ciencias de la Informática, con interés en <strong>QA, bases de datos y análisis de reglas de negocio</strong>, me gusta participar en todo el desarrollo: desde el análisis de requerimientos hasta la implementación, validación y mejora de soluciones. Busco integrarme a un equipo donde pueda aportar, colaborar en proyectos y seguir creciendo profesionalmente.
-</div>
+</div><BR>
 
-### Stack Tecnológico
 <div align="center">
 <table>
+  <tr>
+    <th colspan="2">Stack Tecnológico</th>
+  </tr>
   <tr>
     <td align="center" valign="top">
       <b>Lenguajes</b><br/><br/>
@@ -63,14 +65,34 @@ Soy licenciado en Ciencias de la Informática, con interés en <strong>QA, bases
 </table>
 </div>
 
-
-### Certificaciones
 <div align="center">
-
-| <a href="https://www.credly.com/badges/4e56358b-e134-434a-b007-9f33647046dc/public_url"><img src="https://images.credly.com/size/340x340/images/be625773-6d9f-48c0-b530-81897b58b1bf/image.png" width="120" alt="Google Ciberseguridad" /></a> | <a href="https://www.credly.com/badges/5a6a2288-ed20-4272-b1ee-c8b51c4599fc/public_url"><img src="https://images.credly.com/size/340x340/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png" width="120" alt="Google Fundamentos de IA" /></a> | <a href="https://www.credly.com/badges/dc9327da-94db-4157-9ffb-5314eae408a5/public_url"><img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="120" alt="Cisco Introducción a la ciberseguridad" /></a> | <a href="https://www.credly.com/badges/34748923-2889-4c5a-96b2-d4d4c0c76196/public_url"><img src="https://images.credly.com/size/340x340/images/08aeec7e-bcc9-4ef8-a84e-1f3cf27ff5e8/image.png" width="120" alt="Huawei Descripción general de IA" /></a> 
-|:---:|:---:|:---:|:---:|
-| **Google**<br/>Ciberseguridad | **Google**<br/>Fundamentos de IA | **Cisco**<br/>Introducción a la ciberseguridad | **Huawei**<br/>Inteligencia Artificial |
-
+<table>
+  <tr>
+    <th colspan="5">Certificaciones</th>
+  </tr>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://www.credly.com/badges/4e56358b-e134-434a-b007-9f33647046dc/public_url"><img src="https://images.credly.com/size/340x340/images/be625773-6d9f-48c0-b530-81897b58b1bf/image.png" width="100" alt="Google Ciberseguridad" /></a><br/>
+      <b>Google</b><br/>Ciberseguridad
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.credly.com/badges/5a6a2288-ed20-4272-b1ee-c8b51c4599fc/public_url"><img src="https://images.credly.com/size/340x340/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png" width="100" alt="Google Fundamentos de IA" /></a><br/>
+      <b>Google</b><br/>Fundamentos de IA
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.credly.com/badges/dc9327da-94db-4157-9ffb-5314eae408a5/public_url"><img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="100" alt="Cisco Introducción a la ciberseguridad" /></a><br/>
+      <b>Cisco</b><br/>Introducción a la ciberseguridad
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.credly.com/badges/34748923-2889-4c5a-96b2-d4d4c0c76196/public_url"><img src="https://images.credly.com/size/340x340/images/08aeec7e-bcc9-4ef8-a84e-1f3cf27ff5e8/image.png" width="100" alt="Huawei Inteligencia Artificial" /></a><br/>
+      <b>Huawei</b><br/>Inteligencia Artificial
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/ErickMonroy/ErickMonroy/tree/main/Certificados"><img src="https://img.shields.io/badge/%2B-242938?style=for-the-badge" width="60" alt="Ver más certificaciones" /></a><br/>
+      <b>Más</b><br/>certificaciones
+    </td>
+  </tr>
+</table>
 </div>
 
 <div align="center">
