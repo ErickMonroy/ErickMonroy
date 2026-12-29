@@ -6,8 +6,7 @@
 </h3>
 
 <div align="justify">
-Soy licenciado en Ciencias de la Informática, con interés en <strong>QA, bases de datos y análisis de reglas de negocio</strong>, me gusta participar en todo el desarrollo: desde el análisis de requerimientos hasta la implementación, validación y mejora de soluciones. <br><br>
-Busco integrarme a un equipo donde pueda aportar, colaborar en proyectos y seguir creciendo profesionalmente.
+Soy licenciado en Ciencias de la Informática, con interés en <strong>QA, bases de datos y análisis de reglas de negocio</strong>, me gusta participar en todo el desarrollo: desde el análisis de requerimientos hasta la implementación, validación y mejora de soluciones. Busco integrarme a un equipo donde pueda aportar, colaborar en proyectos y seguir creciendo profesionalmente.
 </div>
 
 ### Stack Tecnológico
