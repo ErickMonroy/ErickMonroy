@@ -1,14 +1,8 @@
 <h1 align="center">ERICK MONROY</h1>
 
 <h3 align="center">
-  <span style="display: inline-flex; align-items: center; gap: 6px;">
-    Lic. Ciencias de la Informática 
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=810000&center=false&vCenter=true&width=180&height=30&lines=%7C+UPIICSA+-+IPN;%7C+Big+Data;%7C+Bases+de+Datos;%7C+QA+Tester"
-      alt="UPIICSA IPN"
-      style="vertical-align: middle;"
-    />
-  </span>
+  Lic. Ciencias de la Informática
+  <img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=ffffff&center=false&vCenter=true&width=180&height=30&lines=%7C+UPIICSA+-+IPN;%7C+Big+Data;%7C+Bases+de+Datos;%7C+QA+Tester" alt="UPIICSA IPN" />
 </h3>
 
 <div align="justify">
